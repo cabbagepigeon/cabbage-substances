@@ -1,15 +1,20 @@
+{
+  "type": "sequence",
+  "functions":
 [
   {
-    "function": "minecraft:set_enchantments",
+    "type": "minecraft:set_enchantments",
     "enchantments": {
-      "minecraft:binding_curse": -1
+      "minecraft:binding_curse": -1,
+      "minecraft:vanishing_curse": -1
     },
     "add": true
   },
   {
-    "function": "minecraft:set_components",
+    "type": "minecraft:set_components",
     "components": {
       "!minecraft:glider": {}
     }
   }
 ]
+}
