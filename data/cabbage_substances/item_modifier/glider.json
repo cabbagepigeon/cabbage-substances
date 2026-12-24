@@ -13,10 +13,7 @@
   {
     "type": "minecraft:set_components",
     "components": {
-      "minecraft:glider": {},
-      "minecraft:equippable": {
-        "slot": "head"
-      }
+      "minecraft:glider": {}
     }
   }
 ]}
